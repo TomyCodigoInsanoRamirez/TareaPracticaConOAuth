@@ -1,0 +1,21 @@
+# 1. Secretos (NUNCA se suben)
+.env
+.env.local
+
+# 2. Entorno virtual de Python
+entorno/
+venv/
+__pycache__/
+*.pyc
+
+# 3. Archivos de Docker (opcional, pero pro)
+.docker/
+
+# 4. IDEs y editores
+.vscode/
+.idea/
+*.code-workspace
+
+# 5. Sistema
+Thumbs.db
+.DS_Store

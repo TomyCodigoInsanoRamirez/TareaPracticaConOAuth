@@ -1,0 +1,7 @@
+## EJECUTAR CON DOCKER
+1. Crear .env con tus credenciales
+    FLASK_SECRET_KEY=
+    GOOGLE_CLIENT_ID=
+    GOOGLE_CLIENT_SECRET=
+2. docker-compose up --build
+3. Abrir http://localhost:5000
